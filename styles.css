@@ -11,3 +11,5 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .cert-link { text-decoration: underline; text-decoration-color: var(--gold-light); text-underline-offset: .2em; }
 .cert-link:hover { color: var(--gold); }
 .cert-link:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+
+.portrait-detail{display:flex;align-items:center;gap:16px;margin:26px 0 0}.portrait-detail img{width:96px;height:auto;display:block}.portrait-detail figcaption{font-size:13px;color:var(--muted)}
