@@ -1,37 +1,26 @@
-# Portfolio — Théophile Kibonge Ndobo
+# Portfolio de Théophile Kibonge Ndobo
 
-Site statique bilingue (français / anglais), conçu en HTML, CSS et JavaScript sans dépendance de build.
+Site statique bilingue en HTML, CSS et JavaScript.
+
+## Adresse publique
+
+https://garbo-243.github.io/portfolio/
 
 ## Aperçu local
 
-Ouvrir `index.html` dans un navigateur. Pour un aperçu plus fidèle, lancer un serveur local depuis ce dossier :
+Ouvrir index.html dans un navigateur ou lancer un serveur local avec Python.
 
-```bash
-python3 -m http.server 8000
-```
+    python -m http.server 8000
 
-Puis ouvrir `http://localhost:8000`.
+Ouvrir http://localhost:8000/.
 
-## Publication GitHub Pages
+## Google Search Console
 
-1. Créer un dépôt public nommé `portfolio` sur le compte `REASPER-243`.
-2. Décompresser ce dossier et envoyer **tout son contenu** à la racine du dépôt (y compris `.github/workflows/deploy.yml`).
-3. Dans GitHub : **Settings → Pages → Build and deployment → Source : GitHub Actions**.
-4. La workflow publiera le site à chaque push sur `main`.
-5. URL attendue si le dépôt s'appelle `portfolio` : `https://reasper-243.github.io/portfolio/`.
+1. Ajouter la propriété de préfixe d’URL https://garbo-243.github.io/portfolio/ si elle n’est pas déjà présente.
+2. Vérifier la propriété avec la méthode proposée par Google. Conserver la balise de vérification existante tant qu’elle est utilisée.
+3. Dans Sitemaps, soumettre https://garbo-243.github.io/portfolio/sitemap.xml.
+4. Dans Inspection de l’URL, inspecter l’accueil puis demander son indexation si nécessaire.
 
-## Référencement Google après publication
+Le fichier robots.txt du projet est accessible sous /portfolio/robots.txt. Les robots consultent le fichier robots.txt à la racine du domaine pour leurs règles. Le sitemap peut être soumis directement dans Search Console.
 
-1. Vérifier l'URL publique dans Google Search Console.
-2. Utiliser l'inspection d'URL pour demander l'indexation de la page d'accueil.
-3. Ajouter un sitemap.xml une fois l'URL publique définitive connue.
-4. Vérifier les données structurées Person / ProfilePage avec l'outil de test de résultats enrichis.
-
-L'indexation et l'apparition en tête des résultats ne sont pas garanties. Le balisage structuré aide les moteurs à comprendre la page mais ne garantit aucun panneau de connaissance.
-
-## Informations à vérifier avant publication
-
-- Confirmer que le lien LinkedIn avec le caractère accentué correspond bien à l'URL publique du profil.
-- Vérifier le numéro de téléphone affiché.
-- Confirmer les intitulés, dates et descriptions des formations et certifications.
-- Le lien du dépôt ShopFlow est volontairement laissé en attente : le chemin GitHub exact doit être confirmé avant publication.
+Google décide du délai et de l’indexation. Une demande ne garantit pas une apparition immédiate ni un classement donné.
